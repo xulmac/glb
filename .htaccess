@@ -1,0 +1,7 @@
+# Enable CORS for all domains
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Origin "*"
+</IfModule>
+
+# Set correct mime type for glb files
+AddType model/gltf-binary .glb
